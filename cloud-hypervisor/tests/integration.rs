@@ -7663,7 +7663,7 @@ mod common_parallel {
         let boot_vcpus = 2;
         let max_vcpus = 4;
 
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
@@ -8468,7 +8468,7 @@ mod common_parallel {
         let boot_vcpus = 2;
         let max_vcpus = 4;
         let dest_event_path = temp_event_monitor_path(&guest.tmp_dir);
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
@@ -10684,7 +10684,7 @@ mod common_parallel {
         let boot_vcpus = 2;
         let max_vcpus = 4;
 
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
@@ -10911,7 +10911,7 @@ mod common_parallel {
         let boot_vcpus = 6;
         let max_vcpus = 12;
 
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
@@ -11155,7 +11155,7 @@ mod common_parallel {
         let boot_vcpus = 2;
         let max_vcpus = 4;
 
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
@@ -12636,7 +12636,7 @@ mod ivshmem {
         let boot_vcpus = 2;
         let max_vcpus = 4;
 
-        let pmem_temp_file = pmem_backing_file(128 << 20);
+        let pmem_temp_file = pmem_backing_file(32 << 20);
         Command::new("mkfs.ext4")
             .arg(pmem_temp_file.as_path())
             .output()
